@@ -11,7 +11,7 @@ const socialLinks = [
   { name: "Telegram", icon: <FaTelegram />, url: "https://t.me/fabriziogamboa", color: "bg-blue-500" },
 ];
 
-const discordID = "pixwolf";
+const discordID = "pixl_wolf";
 
 const Social: React.FC = () => {
   const [copied, setCopied] = useState(false);
